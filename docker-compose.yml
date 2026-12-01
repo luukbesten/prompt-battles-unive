@@ -1,0 +1,13 @@
+# Voorbeeld voor een interne server. Zet de app ALTIJD achter een SSO-proxy
+# (bijv. Microsoft Entra ID) die de login-header meestuurt. Zie README.md.
+services:
+  prompt-arena:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - arena-data:/data
+    ports:
+      - "127.0.0.1:8080:8080"   # alleen bereikbaar via de proxy op dezelfde server
+volumes:
+  arena-data:

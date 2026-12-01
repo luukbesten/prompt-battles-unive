@@ -1,0 +1,13 @@
+{
+  "name": "prompt-arena",
+  "version": "1.0.0",
+  "description": "Prompt Arena – intern spel om AI-prompts te delen, te testen en van elkaar te leren (Univé Noord Nederland)",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "DEV_USER=test.gebruiker@unive.nl ID_SALT=dev node server.js"
+  },
+  "dependencies": {}
+}
